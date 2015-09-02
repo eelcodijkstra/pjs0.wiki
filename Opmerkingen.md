@@ -12,6 +12,10 @@ Deze lesstof is bedoeld voor alle leerlingen, van alle profielen.
 
 Het vak Informatica, en in het bijzonder het onderdeel programmeren, is anders dan de meeste andere vakken op school. Dit betekent dat je ook moet leren om met deze stof om te gaan.
 
+* programmeren is een constructieve, praktische activiteit. 
+* het is menselijk en normaal dat je bij het programmeren *fouten maakt* (je programma bevat dan *bugs*; de computer doet iets anders dan je verwacht). Dat is niet te vermijden - maar je moet wel leren om hiermee om te gaan - zeker als je perfectionistisch bent.
+* als het niet werkt zoals je verwacht, moet je kunnen vinden waar dit aan ligt. Dit heet *debugging*. Je kunt dit op een systematische manier aanpakken: ook dat moet je leren.
+* 
 
 ### Onderwijzen van programmeren
 
@@ -49,4 +53,28 @@ Er zijn meerdere manieren om de stof aan te bieden. De traditionele manier is bo
 
 Bij "Better Explained" wordt de methode gehanteerd om eerst een overzicht te geven, en dit dan geleidelijk verder uit te werken. (Vergelijk met de opbouw van een plaatje op het scherm: lijn voor lijn, met alle details; of eerst globaal, en geleidelijk meer detail.)
 
+
+#### Misverstanden?
+
+Wat zijn de misverstanden die een leerling kan hebben m.b.t. programmeren? Dat is belangrijk om te weten, omdat deze misverstanden de leerling dwars kunnen zitten bij het programmeren.
+
+> Hoe kun je vaststellen of een leerling een bepaald concept goed begrijpt, of welk misverstand een leerling mogelijk heeft?
+
+
+#### Debugging
+
+Hoe kunnen we debugging onderwijzen?
+
+Je kunt debugging op een systematische manier aanpakken. Hierbij gebruik je de "wetenschappelijke cyclus":
+
+* opstellen van een hypothese;
+    * je hebt een theorie waar de fout kan zitten; in het begin is dat misschien "overal".
+* testen van de hypothese;
+    * je voert het programma uit op zo'n manier dat je aan de uitvoer je hypothese kunt toetsen. Hiervoor kan het nodig zijn om extra opdrachten aan het programma toe te voegen, bijvoorbeeld om 
+* 
+* 
+
+#### Test Driven Development
+
+Het zoeken naar fouten (bugs) in een programma kost veel tijd. Hoe kun je voorkomen dat deze fouten in het programma komen. Of, hoe kun je ervoor zorgen dat deze zo snel mogelijk ontdekt worden?
 
